@@ -1,0 +1,8 @@
+﻿Column,Example,Notes
+Customer,Acme Insurance,Text
+Date,01/10/2025,YYYY-MM-DD format
+premium processed,1350,Integer
+Payment plans established,155000,Number
+Defalut payments made ,36000,Number
+Cuistomer logins ,98.7,Number
+total overdue customers,1.7,number
